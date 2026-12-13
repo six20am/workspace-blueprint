@@ -10,12 +10,12 @@
     "render": "node render.mjs"
   },
   "dependencies": {
-    "@remotion/bundler": "4.0.506",
-    "@remotion/cli": "4.0.506",
-    "@remotion/renderer": "4.0.506",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "remotion": "4.0.506"
+    "remotion": "4.0.549"
   },
   "devDependencies": {
     "@types/react": "19.2.18",
